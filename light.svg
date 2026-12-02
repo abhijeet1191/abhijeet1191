@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+      width="1180" height="610" viewBox="0 0 1180 610" role="img"
+      aria-label="Abhijeet Singh, aspiring data scientist focused on Python, data analysis and machine learning.">
+      <title>Abhijeet Singh — Data Science &amp; Machine Learning</title>
+      <defs>
+        <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#f4f8fc"/><stop offset="1" stop-color="#eef5fb"/>
+        </linearGradient>
+        <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#6d5ce7"/><stop offset="1" stop-color="#087eaa"/>
+        </linearGradient>
+        <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+          <path d="M28 0H0V28" fill="none" stroke="#c9d9e8" stroke-opacity=".22" stroke-width="1"/>
+        </pattern>
+        <filter id="soft"><feGaussianBlur stdDeviation="12"/></filter>
+        <clipPath id="portraitClip"><rect x="58" y="145" width="400" height="355" rx="16"/></clipPath>
+      </defs>
+      <rect width="1180" height="610" rx="24" fill="url(#bgGrad)"/>
+      <rect width="1180" height="610" rx="24" fill="url(#grid)" opacity=".55"/>
+      <circle cx="1050" cy="70" r="170" fill="#d6eef7" opacity=".22" filter="url(#soft)"/>
+      <rect x="1" y="1" width="1178" height="608" rx="23" fill="none" stroke="#c9d9e8" stroke-width="2"/>
+      <rect x="1" y="1" width="1178" height="46" rx="23" fill="#ffffff" opacity=".95"/>
+      <path d="M1 47H1179" stroke="#c9d9e8"/>
+      <circle cx="28" cy="24" r="6" fill="#ff6b6b"/><circle cx="50" cy="24" r="6" fill="#f6c85f"/><circle cx="72" cy="24" r="6" fill="#55c78a"/>
+      <text x="100" y="29" fill="#60758a" font-family="monospace" font-size="14">abhijeet@github: ~/profile</text>
+      <text x="1090" y="29" text-anchor="end" fill="#087eaa" font-family="monospace" font-size="12">● PROFILE ONLINE</text>
+
+      <rect x="34" y="70" width="450" height="510" rx="18" fill="#ffffff" fill-opacity=".82" stroke="#c9d9e8"/>
+      <text x="58" y="106" fill="#087eaa" font-family="monospace" font-size="13" letter-spacing="2">01 / VISUAL.MAP</text>
+      <rect x="58" y="122" width="402" height="378" rx="16" fill="#eef5fb" stroke="#c9d9e8"/>
+      <g clip-path="url(#portraitClip)">
+<text x="65" y="145.0" fill="#087eaa" fill-opacity="0.42" font-family="monospace" font-size="8.2" letter-spacing="1.1">:,,,,;;;;;;;;sr.,:;iiiirrrrriir .,322222222222AA</text>
+<text x="65" y="152.7" fill="#087eaa" fill-opacity="0.45" font-family="monospace" font-size="8.2" letter-spacing="1.1">,,,.,:;;;:;;;sr,,:;iiiiiiiiiiis .:52222222AAX, ,</text>
+<text x="65" y="160.4" fill="#087eaa" fill-opacity="0.49" font-family="monospace" font-size="8.2" letter-spacing="1.1">,,..,:;;;:::;ss:::.;iiiiii;i;;s .:522A22222AAsXA</text>
+<text x="65" y="168.1" fill="#087eaa" fill-opacity="0.53" font-family="monospace" font-size="8.2" letter-spacing="1.1">,...,:;;::::;ss:.       ;s5MM32 ,,2AA2siiii;irrr</text>
+<text x="65" y="175.8" fill="#087eaa" fill-opacity="0.56" font-family="monospace" font-size="8.2" letter-spacing="1.1">....,:;;::::;ss;:::::,;h999B@@BhSH5AXs:rXXXXAAAA</text>
+<text x="65" y="183.5" fill="#087eaa" fill-opacity="0.42" font-family="monospace" font-size="8.2" letter-spacing="1.1">....,:;;::::;sX;;;;i;X9@B&amp;&amp;@@@@@@@9r:::rXXXXXXAA</text>
+<text x="65" y="191.2" fill="#087eaa" fill-opacity="0.45" font-family="monospace" font-size="8.2" letter-spacing="1.1">....,:;;::::;sAii;;;X9@&amp;@@@@@@@@@@@3XX:;iiirsXAA</text>
+<text x="65" y="198.9" fill="#087eaa" fill-opacity="0.49" font-family="monospace" font-size="8.2" letter-spacing="1.1">.....:;:::::;sAii;;r9B&amp;@@@@@@@@&amp;@@@Sss:;iiirsXAA</text>
+<text x="65" y="206.6" fill="#087eaa" fill-opacity="0.53" font-family="monospace" font-size="8.2" letter-spacing="1.1">.....:;:::::;sXiii;3@@@@BM55h9@@@@@&amp;2X::;iirrXXA</text>
+<text x="65" y="214.3" fill="#087eaa" fill-opacity="0.56" font-family="monospace" font-size="8.2" letter-spacing="1.1">....,:;:::::;sXiii;5@@G5XrsA2S@@@@@@2X::;;iirsXX</text>
+<text x="65" y="222.0" fill="#087eaa" fill-opacity="0.42" font-family="monospace" font-size="8.2" letter-spacing="1.1">....,:;:::::;sAiii;r&amp;#GAs3Mh5M@@@@@&amp;AX::;;iirsXX</text>
+<text x="65" y="229.7" fill="#087eaa" fill-opacity="0.45" font-family="monospace" font-size="8.2" letter-spacing="1.1">....,:;:::::;sAriii;A2325##M359@@@@9XX::;;iirsXA</text>
+<text x="65" y="237.4" fill="#087eaa" fill-opacity="0.49" font-family="monospace" font-size="8.2" letter-spacing="1.1">....,:;:::::;sAriii;:,ii25352AS@&amp;@@GAX;;;;iirsXA</text>
+<text x="65" y="245.1" fill="#087eaa" fill-opacity="0.53" font-family="monospace" font-size="8.2" letter-spacing="1.1">....,:;;::::;sArrii;ir;rAXiisXSSS@@SAX;;iiirrsXA</text>
+<text x="65" y="252.8" fill="#087eaa" fill-opacity="0.56" font-family="monospace" font-size="8.2" letter-spacing="1.1">,...,:;;::::;XArrii;sMMSM2rsXM&amp;MS@B2XX;iiirrsXAA</text>
+<text x="65" y="260.5" fill="#087eaa" fill-opacity="0.42" font-family="monospace" font-size="8.2" letter-spacing="1.1">,...,:;;::::iXArrii;r3hS#S35MSG#9&amp;MsXX;rrrrssXAA</text>
+<text x="65" y="268.2" fill="#087eaa" fill-opacity="0.45" font-family="monospace" font-size="8.2" letter-spacing="1.1">,,..,:;;::::;XArii;;sh3MhhhS#i.,,sXXXX;sssssXXA2</text>
+<text x="65" y="275.9" fill="#087eaa" fill-opacity="0.49" font-family="monospace" font-size="8.2" letter-spacing="1.1">,,..,:;;:::;iX2XA233SS9SG#9@3;i;;isXXXissXXXXAA2</text>
+<text x="65" y="283.6" fill="#087eaa" fill-opacity="0.53" font-family="monospace" font-size="8.2" letter-spacing="1.1">,,,.,:;:rMHG#9BB@@@&amp;9A@@@@&amp;#sAH5;irAAAiAAAAAA225</text>
+<text x="65" y="291.3" fill="#087eaa" fill-opacity="0.56" font-family="monospace" font-size="8.2" letter-spacing="1.1">,,,.,:;;S&amp;&amp;&amp;&amp;&amp;@@@&amp;B&amp;9.####S#359h;irrrr;rrrrsssXX</text>
+<text x="65" y="299.0" fill="#087eaa" fill-opacity="0.42" font-family="monospace" font-size="8.2" letter-spacing="1.1">,,,,,:;MB&amp;&amp;&amp;&amp;@@@&amp;&amp;&amp;&amp;9 X9SS#&amp;GX@9rrrii:,::::;;;;i</text>
+<text x="65" y="306.7" fill="#087eaa" fill-opacity="0.45" font-family="monospace" font-size="8.2" letter-spacing="1.1">,,,,::2&amp;&amp;&amp;B&amp;@@@&amp;&amp;&amp;&amp;@S:;5GhGHi5@@SAsiXH5r,,,,,,,:</text>
+<text x="65" y="314.4" fill="#087eaa" fill-opacity="0.49" font-family="monospace" font-size="8.2" letter-spacing="1.1">:,,,,s9&amp;&amp;@&amp;&amp;@@&amp;&amp;&amp;&amp;&amp;@#;:,AM2rA#@@@&amp;AXM99&amp;r,::::::</text>
+<text x="65" y="322.1" fill="#087eaa" fill-opacity="0.53" font-family="monospace" font-size="8.2" letter-spacing="1.1">:,,,;#@@@@@@@&amp;&amp;&amp;&amp;@@@H    r;r2&amp;@@@@9BB##&amp;2,::::::</text>
+<text x="65" y="329.8" fill="#087eaa" fill-opacity="0.56" font-family="monospace" font-size="8.2" letter-spacing="1.1">:,,,M&amp;&amp;@@@@@@&amp;&amp;@&amp;@&amp;@5    .,.r&amp;@@@@@HXs,3S:::::::</text>
+<text x="65" y="337.5" fill="#087eaa" fill-opacity="0.42" font-family="monospace" font-size="8.2" letter-spacing="1.1">:,,3&amp;&amp;@@@@@@@&amp;&amp;@@@@@r       s@@@@@@;.  #@A::::::</text>
+<text x="65" y="345.2" fill="#087eaa" fill-opacity="0.45" font-family="monospace" font-size="8.2" letter-spacing="1.1">:,iB@&amp;&amp;@@@@@@@@@@@@&amp;, .    :2@@@@@@r :G@@S:::::;</text>
+<text x="65" y="352.9" fill="#087eaa" fill-opacity="0.49" font-family="monospace" font-size="8.2" letter-spacing="1.1">:,M&amp;B&amp;@@@@@@@@@@@@@#  .   ,,s@@@@@@BH&amp;@@@&amp;A:;;;;</text>
+<text x="65" y="360.6" fill="#087eaa" fill-opacity="0.53" font-family="monospace" font-size="8.2" letter-spacing="1.1">,AB&amp;@@@@@@@@@@@@@@@M .    , X@@@@@@@@@@@@@Bi:;;;</text>
+<text x="65" y="368.3" fill="#087eaa" fill-opacity="0.56" font-family="monospace" font-size="8.2" letter-spacing="1.1">r9&amp;&amp;&amp;@@@@@@@@@@@@@@X     .  X@@@@@@@@@@&amp;@@@H;;;;</text>
+<text x="65" y="376.0" fill="#087eaa" fill-opacity="0.42" font-family="monospace" font-size="8.2" letter-spacing="1.1">H@@&amp;@@@@@@@@@@@@@@&amp;, ..  .  2@@@@@@@@@@@@@@@5:;;</text>
+<text x="65" y="383.7" fill="#087eaa" fill-opacity="0.45" font-family="monospace" font-size="8.2" letter-spacing="1.1">&amp;&amp;&amp;@@@@@@@@@@@@@@@H,::.  ,  2@@@@@@@@@@@@@@@&amp;X:;</text>
+<text x="65" y="391.4" fill="#087eaa" fill-opacity="0.49" font-family="monospace" font-size="8.2" letter-spacing="1.1">&amp;@@@@@@@@@@@@@@@@@2:,   .   3@@@@@@@@@@@@@@@@Bsi</text>
+<text x="65" y="399.1" fill="#087eaa" fill-opacity="0.53" font-family="monospace" font-size="8.2" letter-spacing="1.1">@@@@@@@@@@@@@@@@@#i.      ::M@@@@@@@@@@@@@@@@@Ss</text>
+<text x="65" y="406.8" fill="#087eaa" fill-opacity="0.56" font-family="monospace" font-size="8.2" letter-spacing="1.1">&amp;&amp;&amp;@@@@@@@@@@@@@@5,         A@@@@@@@@@@@@@@@@@@2</text>
+<text x="65" y="414.5" fill="#087eaa" fill-opacity="0.42" font-family="monospace" font-size="8.2" letter-spacing="1.1">BBBB@@@@@@@@@@@@B2;     ..,:5@@@@@@@B&amp;@@@@@@@@@h</text>
+<text x="65" y="422.2" fill="#087eaa" fill-opacity="0.45" font-family="monospace" font-size="8.2" letter-spacing="1.1">BBBBBBG@@@@@@@@BX:     :;irAH@@@@@@@#M@@@@@@@@@2</text>
+<text x="65" y="429.9" fill="#087eaa" fill-opacity="0.49" font-family="monospace" font-size="8.2" letter-spacing="1.1">BBBBBBB@@@@@@@@Mi         .;2@@@@@@@BiS@@@@@@@G;</text>
+<text x="65" y="437.6" fill="#087eaa" fill-opacity="0.53" font-family="monospace" font-size="8.2" letter-spacing="1.1">@@@&amp;&amp;&amp;&amp;&amp;&amp;@@@@@Hi.      ...,r3@@@@@@@@r3@@@@@@@5;</text>
+<text x="65" y="445.3" fill="#087eaa" fill-opacity="0.56" font-family="monospace" font-size="8.2" letter-spacing="1.1">#SSSGGHA,iGGG3: .,,, .:;;;i;;23333332i5522222As,</text>
+<text x="65" y="453.0" fill="#087eaa" fill-opacity="0.42" font-family="monospace" font-size="8.2" letter-spacing="1.1">                                                </text>
+<text x="65" y="460.7" fill="#087eaa" fill-opacity="0.45" font-family="monospace" font-size="8.2" letter-spacing="1.1">                                                </text>
+<text x="65" y="468.4" fill="#087eaa" fill-opacity="0.49" font-family="monospace" font-size="8.2" letter-spacing="1.1">                                                </text>
+<text x="65" y="476.1" fill="#087eaa" fill-opacity="0.53" font-family="monospace" font-size="8.2" letter-spacing="1.1">                                                </text>
+</g>
+      <rect x="58" y="516" width="402" height="42" rx="10" fill="#eef5fb" stroke="#c9d9e8"/>
+      <text x="78" y="542" fill="#60758a" font-family="monospace" font-size="13">~/profile $</text>
+      <text x="190" y="542" fill="#087eaa" font-family="monospace" font-size="13">build · learn · analyze</text>
+      <rect x="510" y="70" width="636" height="510" rx="18" fill="#ffffff" fill-opacity=".84" stroke="#c9d9e8"/>
+      <text x="544" y="106" fill="#087eaa" font-family="monospace" font-size="13" letter-spacing="2">02 / SYSTEM.INFO</text>
+      <text x="544" y="160" fill="#10243a" font-family="Arial, sans-serif" font-size="38" font-weight="700">Abhijeet Singh</text>
+      <text x="546" y="194" fill="#6d5ce7" font-family="Arial, sans-serif" font-size="19" font-weight="600">Aspiring Data Scientist</text>
+      <text x="546" y="226" fill="#60758a" font-family="Arial, sans-serif" font-size="14">Computer Science &amp; Engineering · B.Tech (2023–2027)</text>
+      <path d="M544 248H1112" stroke="#c9d9e8"/>
+      <text x="546" y="278" fill="#60758a" font-family="monospace" font-size="12">FOCUS</text>
+      <text x="680" y="278" fill="#10243a" font-family="Arial, sans-serif" font-size="15">Data Science · Machine Learning · Data Analytics</text>
+      <text x="546" y="316" fill="#60758a" font-family="monospace" font-size="12">LOCATION</text>
+      <text x="680" y="316" fill="#10243a" font-family="Arial, sans-serif" font-size="15">Greater Noida, India</text>
+      <text x="546" y="354" fill="#60758a" font-family="monospace" font-size="12">EXPERIENCE</text>
+      <text x="680" y="354" fill="#10243a" font-family="Arial, sans-serif" font-size="15">Machine Learning Intern · IIT (BHU), 2026</text>
+      <path d="M544 378H1112" stroke="#c9d9e8"/>
+      <text x="546" y="408" fill="#087eaa" font-family="monospace" font-size="12" letter-spacing="1">CORE TOOLKIT</text>
+<rect x="546" y="430" width="72" height="27" rx="13" fill="#eef5fb" stroke="#c9d9e8"/>
+<circle cx="558" cy="443.5" r="3" fill="#087eaa"/>
+<text x="568" y="448" fill="#10243a" font-family="Arial, sans-serif" font-size="12">Python</text>
+<rect x="627" y="430" width="72" height="27" rx="13" fill="#eef5fb" stroke="#c9d9e8"/>
+<circle cx="639" cy="443.5" r="3" fill="#087eaa"/>
+<text x="649" y="448" fill="#10243a" font-family="Arial, sans-serif" font-size="12">Pandas</text>
+<rect x="708" y="430" width="68" height="27" rx="13" fill="#eef5fb" stroke="#c9d9e8"/>
+<circle cx="720" cy="443.5" r="3" fill="#087eaa"/>
+<text x="730" y="448" fill="#10243a" font-family="Arial, sans-serif" font-size="12">NumPy</text>
+<rect x="785" y="430" width="120" height="27" rx="13" fill="#eef5fb" stroke="#c9d9e8"/>
+<circle cx="797" cy="443.5" r="3" fill="#087eaa"/>
+<text x="807" y="448" fill="#10243a" font-family="Arial, sans-serif" font-size="12">Scikit-learn</text>
+<rect x="914" y="430" width="104" height="27" rx="13" fill="#eef5fb" stroke="#c9d9e8"/>
+<circle cx="926" cy="443.5" r="3" fill="#087eaa"/>
+<text x="936" y="448" fill="#10243a" font-family="Arial, sans-serif" font-size="12">TensorFlow</text>
+<rect x="546" y="468" width="88" height="27" rx="13" fill="#eef5fb" stroke="#c9d9e8"/>
+<circle cx="558" cy="481.5" r="3" fill="#087eaa"/>
+<text x="568" y="486" fill="#10243a" font-family="Arial, sans-serif" font-size="12">Power BI</text>
+<rect x="643" y="468" width="68" height="27" rx="13" fill="#eef5fb" stroke="#c9d9e8"/>
+<circle cx="655" cy="481.5" r="3" fill="#087eaa"/>
+<text x="665" y="486" fill="#10243a" font-family="Arial, sans-serif" font-size="12">SQL</text>
+<rect x="720" y="468" width="96" height="27" rx="13" fill="#eef5fb" stroke="#c9d9e8"/>
+<circle cx="732" cy="481.5" r="3" fill="#087eaa"/>
+<text x="742" y="486" fill="#10243a" font-family="Arial, sans-serif" font-size="12">Streamlit</text>
+<rect x="825" y="468" width="104" height="27" rx="13" fill="#eef5fb" stroke="#c9d9e8"/>
+<circle cx="837" cy="481.5" r="3" fill="#087eaa"/>
+<text x="847" y="486" fill="#10243a" font-family="Arial, sans-serif" font-size="12">Matplotlib</text>
+<path d="M544 526H1112" stroke="#c9d9e8"/>
+      <text x="546" y="552" fill="#60758a" font-family="monospace" font-size="12">BUILDING WITH DATA · CURIOUS BY DESIGN</text>
+      <text x="1112" y="552" text-anchor="end" fill="#087eaa" font-family="monospace" font-size="12">v1.0</text>
+      <animate attributeName="opacity" values="0.96;1;0.96" dur="7s" repeatCount="indefinite"/>
+    </svg>
